@@ -50,5 +50,10 @@ For text detection, I trained a Logistic Regression machine learning model using
 For image detection, I use Tesseract OCR to extract text from screenshots or images, and then the extracted text is sent to the same ML model. For PDFs, I convert the pages into images using pdf2image and extract the text using OCR. For videos, I use OpenCV to extract selected frames and then use OCR to detect text from those frames.
 Apart from machine learning, I also created a rule-based scam detection engine. It checks patterns such as urgent messages, guaranteed income, money-related claims, work-from-home offers, and other suspicious keywords. I combine the ML prediction and rule score to generate the final spam or not-spam result.
 The application also has login, signup, logout, and detection history features. I use SQLite with SQLAlchemy to store user information and detection history. The frontend is developed using HTML, CSS, and Jinja2 templates. Overall, the project combines machine learning, OCR, web development, and database technologies to create one platform for detecting suspicious content.
+## Languages Used
+- **Python**: backend (Flask), machine learning, OCR and the rule engine
+- **HTML**: page structure with Jinja2 templates
+- **CSS**: styling and layout
+- **SQL**: user data and detection history (SQLite via SQLAlchemy)
 Author
 **Talamarla Rajitha**, B.E. Computer Science.
